@@ -156,7 +156,6 @@ A frontend development project focused on website layout, styling and interface 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=gaurabhishek273-prog&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
-
 ---
 
 ## ◆ CURRENT FOCUS
